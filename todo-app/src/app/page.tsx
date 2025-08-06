@@ -15,7 +15,7 @@ export default function Home() {
 
   useEffect(() => {
     const saved = localStorage.getItem('tasks');
-    // if (saved) setTasks(JSON.parse(saved));
+    if (saved) setTasks(JSON.parse(saved));
   }, []);
 
   useEffect(() => {
